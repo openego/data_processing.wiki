@@ -3,7 +3,6 @@ Taken and adapted from the [oemof developer group](https://github.com/oemof/oemo
 **Python files:**  
 
 ```python
-#!/usr/bin/env python3
 """This is the docstring for the example.py module.  Modules names should
 have short, all-lowercase names.  The module name may have underscores if
 this improves readability.
