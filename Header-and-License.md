@@ -14,7 +14,7 @@ a line by itself, preferably preceded by a blank line.
 
 __copyright__ = "NEXT ENERGY" OR "Reiner Lemoine Institut gGmbH" OR "ZNES"
 __license__ = "GNU Affero General Public License Version 3 (AGPL-3.0)"
-__ url__ = "https://github.com/openego/data_processing/blob/master/LICENSE"
+__url__ = "https://github.com/openego/data_processing/blob/master/LICENSE"
 __author__ = "author1, author2"
 
 import some_package
@@ -33,7 +33,7 @@ The module name may have underscores if this improves readability.
 
 __copyright__ = "NEXT ENERGY" OR "Reiner Lemoine Institut gGmbH" OR "ZNES"
 __license__ = "GNU Affero General Public License Version 3 (AGPL-3.0)"
-__ url__ = "https://github.com/openego/data_processing/blob/master/LICENSE"
+__url__ = "https://github.com/openego/data_processing/blob/master/LICENSE"
 __author__ = "author1, author2"
 */
 
