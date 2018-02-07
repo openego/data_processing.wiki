@@ -27,9 +27,19 @@ my code....
 ```sql
 
 /*
+Title of the script.
 A description of the module (short but could be more than one line).
 Modules names should have short, all-lowercase names. 
 The module name may have underscores if this improves readability.
+
+Input
+-----
+schema.table
+schema.table2
+
+Output
+------
+schema.table
 
 __copyright__ = "NEXT ENERGY" OR "Reiner Lemoine Institut gGmbH" OR "ZNES"
 __license__ = "GNU Affero General Public License Version 3 (AGPL-3.0)"
