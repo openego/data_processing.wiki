@@ -3,7 +3,7 @@ Taken and adapted from the [oemof developer group](https://github.com/oemof/oemo
 **Python files:**  
 
 ```python
-"""Title of the script.
+"""Title of the script
 This is the docstring for the example.py module.  Modules names should
 have short, all-lowercase names.  The module name may have underscores if
 this improves readability.
@@ -28,7 +28,7 @@ my code....
 ```sql
 
 /*
-Title of the script.
+Title of the script
 A description of the module (short but could be more than one line).
 Modules names should have short, all-lowercase names. 
 The module name may have underscores if this improves readability.
