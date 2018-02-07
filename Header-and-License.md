@@ -42,7 +42,7 @@ Output
 ------
 schema.table
 
-__copyright__ = "NEXT ENERGY" OR "Reiner Lemoine Institut gGmbH" OR "ZNES"
+__copyright__ = "NEXT ENERGY" OR "Reiner Lemoine Institut" OR "ZNES"
 __license__ = "GNU Affero General Public License Version 3 (AGPL-3.0)"
 __url__ = "https://github.com/openego/data_processing/blob/master/LICENSE"
 __author__ = "author1, author2"
