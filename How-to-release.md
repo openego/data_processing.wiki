@@ -23,7 +23,9 @@ To identify and fix bugs in the dataprocessing a debugging run needs to be start
 Whenever the executing python script stops due to a bug in the current script a fix needs to be added to the release branch by the person responsible for this script. Github issues should be used to assign this task to the relevant person. After adding an appropriate bug fix the executing python script can be started again from the script on were it stopped before. This is done until the whole dataprocessing went through. Please note that this process of debugging can take several days depending on the extent of changes implemented in the dev branch. 
 
 ## REA scripts
-Before executing the REA part of the dataprocessing the number of grid districts needs to be examined, for example using this SQL query 
+Before executing the REA part of the dataprocessing the number of grid districts needs to be examined, for example using this SQL query: `SELECT  COUNT(*)
+FROM    model_draft.ego_grid_mv_griddistrict;
+`
 
 ## Clean run
 The so called clean run is executed after all bugs where removed in the debugging run which ensures a flawless clean run. Prior to the clean run the version numbers in the scripts have to be adjusted. In the clean run also the versioning part in the ego_dp_versioning.sql needs to be included  to copy the data created to the versioned schemata of the database. 
